@@ -10,8 +10,8 @@ Balıkesir Üniversitesi'nde **Bilgisayar Mühendisliği 2. sınıf** öğrencis
 
 ### Teknolojiler
 
-| Alan | |
-|------|---|
+| Alan | Teknolojiler |
+|------|--------------|
 | **Diller** | C# · Python · Java · PHP · SQL · JavaScript · TypeScript |
 | **Backend** | .NET Core · REST API · FastAPI · OOP |
 | **Veritabanı** | MSSQL / T-SQL · Entity Framework · SQLite · Supabase (PostgreSQL) |
