@@ -1,6 +1,6 @@
 ## Merhaba, ben Efe
 
-Balıkesir Üniversitesi'nde **Bilgisayar Mühendisliği 2. sınıf** öğrencisiyim. Backend geliştirmeye odaklanıyorum (**C# / .NET** ve **Python**); veritabanı tasarımı, REST API'ler ve gerçek bir sorunu çözen uygulamalar yazmak hoşuma gidiyor.
+Balıkesir Üniversitesi'nde **Bilgisayar Mühendisliği 3. sınıf** öğrencisiyim. Backend geliştirmeye odaklanıyorum (**C# / .NET** ve **Python**); veritabanı tasarımı, REST API'ler ve gerçek bir sorunu çözen uygulamalar yazmak hoşuma gidiyor.
 
 **Şu an staj arıyorum.**
 
