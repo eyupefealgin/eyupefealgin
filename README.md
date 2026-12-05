@@ -22,6 +22,10 @@ Balıkesir Üniversitesi'nde **Bilgisayar Mühendisliği 2. sınıf** öğrencis
 
 ### Öne çıkan projeler
 
+#### [Kütüphane API — Kitap Ödünç Sistemi](https://github.com/eyupefealgin/kutuphane-api)
+**ASP.NET Core 10 Web API**, katmanlı mimariyle (Domain / Application / Infrastructure / Api). **EF Core + SQL Server** ile migration'lar, soft delete ve **eşzamanlılık koruması** (iki kişi son kopyayı aynı anda alamaz); **JWT** ile kimlik doğrulama ve Admin/Üye rolleri. Ödünç limiti, iade süresi ve gecikme cezası gibi iş kuralları Domain katmanında. **76 xUnit testi**, Docker Compose (API + SQL Server) ve her push'ta testleri ve gerçek SQL Server'la uçtan uca kontrolü çalıştıran **GitHub Actions** CI.
+`C#` `ASP.NET Core` `EF Core` `SQL Server` `JWT` `Docker` `xUnit`
+
 #### [BiletHub — Koltuk Yerleşim ve Bilet Satış Sistemi](https://github.com/eyupefealgin/koltuk-yerlesim-sistemi) · [Canlı demo](https://eyupefealgin.github.io/koltuk-yerlesim-sistemi/)
 Sinema, konser, stadyum gibi birden çok etkinlik için koltuk seçimi ve bilet satışı. Her satışta **QR kodlu bilet** üretiliyor, kapıda **check-in** ile doğrulanıyor. **Supabase realtime** sayesinde bir cihazdaki değişiklik diğerlerinde anında görünüyor; iptal gibi kurallar sadece arayüzde değil **veritabanı fonksiyonlarında** da uygulanıyor.
 `JavaScript` `Supabase` `PostgreSQL` `Realtime`
