@@ -16,7 +16,7 @@ Balıkesir Üniversitesi'nde **Bilgisayar Mühendisliği 2. sınıf** öğrencis
 | **Backend** | .NET Core · REST API · FastAPI · OOP |
 | **Veritabanı** | MSSQL / T-SQL · Entity Framework · SQLite · Supabase (PostgreSQL) |
 | **Frontend / Masaüstü** | HTML5 · CSS3 · React · React Native (Expo) · PyQt5 |
-| **Araçlar** | Git · GitHub · Visual Studio · VS Code |
+| **Araçlar** | Git · GitHub · GitHub Actions · Docker · xUnit · Visual Studio · VS Code |
 
 ---
 
